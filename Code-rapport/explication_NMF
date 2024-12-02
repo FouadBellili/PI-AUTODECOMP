@@ -1,9 +1,0 @@
-Etape 1 : charger le signal .wav
-Etape 2 : Normaliser le signal pour faciliter le traitement
-Etape 3 : Passer dans l'espace des fréquences avec une transformée de fourrier
-Etape 4 : obtenir le spectrogramme
-		1 : avec scipy ( pas convaincu du résultat ) piste : enlever le bruit
-		2 : avec librosa ( a faire puis comparer )
-Etape 5 : Factorisation NMF
-		Permet d'obtenir 2 matrices dont le produit est le spectrogramme. Une matrice représente les fréquences présentes dans le signal. L'autre matrice représente les sources de ces fréquences dans le temps.
-		Le principe pour 
